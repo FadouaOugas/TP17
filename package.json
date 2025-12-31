@@ -1,0 +1,16 @@
+{
+  "name": "serialization-comparison",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Fadoua Ougas",
+  "license": "ISC",
+  "description": "Projet refactorisé et personnalisé - Comparaison des formats de sérialisation",
+  "dependencies": {
+    "protobufjs": "^7.5.4",
+    "xml-js": "^1.6.11"
+  }
+}
